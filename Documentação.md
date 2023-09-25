@@ -10,7 +10,7 @@ Para visualizar as Domain Stories utilizando a ferramenta [egon.io](https://egon
 2. Clique em **⬆️Import story from file** no canto superior direito;
 3. Selecione o arquivo `.dst` referente ao domínio que deseja visualizar, puro *(AS-IS)* ou digitalizado *(TO-BE)*.
 
-### Domínio Puro* (AS-IS)*
+### Domínio Puro *(AS-IS)*
 
 [Clique aqui para baixar o arquivo .dst](/docs/ddd/domain-storytelling/domain-story-puro.dst)
 

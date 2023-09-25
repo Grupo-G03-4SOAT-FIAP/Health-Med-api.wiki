@@ -21,7 +21,7 @@ https://miro.com/app/board/uXjVMkhS5vo=/?share_link_id=406772706555
 
 ### Context Map
 
-O Context Map encontra-se na pasta [docs/ddd/context-map](/docs/ddd/context-map).\
+O Context Map encontra-se na pasta [/docs/ddd/context-map](/docs/ddd/context-map).\
 Para gerar e visualizar o Context Map utilizando a ferramenta [Context Mapper](https://contextmapper.org/) siga o passo a passo abaixo:
 1. Clone o repositório;\
    `git clone https://github.com/Grupo-G03-4SOAT-FIAP/RMS-backend-fase01.git`

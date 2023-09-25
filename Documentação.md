@@ -1,8 +1,8 @@
 Confira abaixo a documentação do projeto.
 
-## Domain-Driven Design
+# Domain-Driven Design
 
-### Domain Storytelling
+## Domain Storytelling
 
 As Domain Stories encontram-se na pasta [/docs/ddd/domain-storytelling](/docs/ddd/domain-storytelling).\
 Para visualizar as Domain Stories utilizando a ferramenta [egon.io](https://egon.io/) siga o passo a passo abaixo:
@@ -10,16 +10,16 @@ Para visualizar as Domain Stories utilizando a ferramenta [egon.io](https://egon
 2. Clique em **⬆️Import story from file** no canto superior direito;
 3. Selecione o arquivo `.dst` referente ao domínio que deseja visualizar, puro *(AS-IS)* ou digitalizado *(TO-BE)*.
 
-#### Domínio Digitalizado *(TO-BE)*
+### Domínio Digitalizado *(TO-BE)*
 
 [Clique aqui para baixar o arquivo .dst](/docs/ddd/domain-storytelling/domain-story-digitalizado.dst)
 
-### Event Storming
+## Event Storming
 
 Clique no link abaixo para acessar o board no Miro.\
 https://miro.com/app/board/uXjVMkhS5vo=/?share_link_id=406772706555
 
-### Context Map
+## Context Map
 
 O Context Map encontra-se na pasta [/docs/ddd/context-map](/docs/ddd/context-map).\
 Para gerar e visualizar o Context Map utilizando a ferramenta [Context Mapper](https://contextmapper.org/) siga o passo a passo abaixo:
@@ -31,6 +31,6 @@ Para gerar e visualizar o Context Map utilizando a ferramenta [Context Mapper](h
 5. Abra o arquivo `context-map.cml` no Visual Studio Code;
 6. Clique com o botão direito do mouse sobre o código do Context Map > **Generate Graphical Context Map**.
 
-### Glossário da Linguagem Ubíqua
+## Glossário da Linguagem Ubíqua
 
 O Glossário da Linguagem Ubíqua do DDD está disponível em https://github.com/Grupo-G03-4SOAT-FIAP/RMS-backend-fase01/wiki/Gloss%C3%A1rio-da-Linguagem-Ub%C3%ADqua-do-DDD

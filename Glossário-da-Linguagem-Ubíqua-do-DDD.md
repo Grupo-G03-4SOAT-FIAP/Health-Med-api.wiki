@@ -1,5 +1,3 @@
-# Glossário da Linguagem Ubíqua do DDD
-
 **Restaurante:** Estabelecimento comercial onde se servem refeições ao público, mediante pagamento.
 
 **Fast-food:** Diz-se de ou lanchonete onde se prepara e serve um tipo de alimentação de preparo padronizado e rápido, em geral lanches, com cardápio limitado.

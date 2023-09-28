@@ -56,3 +56,5 @@ Os produtos dispostos para escolha do cliente serão gerenciados pelo estabeleci
 Deve ser possível acompanhar os pedidos em andamento e tempo de espera de cada pedido.
 
 As informações dispostas no sistema de pedidos precisarão ser gerenciadas pelo estabelecimento através de um painel administrativo.
+
+_Fonte: https://on.fiap.com.br/mod/conteudoshtml/view.php?id=345044_

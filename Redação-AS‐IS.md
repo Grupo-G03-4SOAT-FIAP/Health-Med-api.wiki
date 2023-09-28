@@ -1,5 +1,3 @@
-# AS IS
-
 Na lanchonete do bairro, onde o sucesso está em alta, o processo de pedido, pagamento, preparação e entrega dos pedidos é uma operação habilmente coordenada, mesmo sem um sistema automatizado. Veja como tudo acontece:
 
 **Pedido e Pagamento do Cliente:**

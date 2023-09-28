@@ -1,1 +1,0 @@
-> _“Nós somos a Tropa de Elite, o resto é teoria.” — Capitão Nascimento no filme Tropa de Elite._

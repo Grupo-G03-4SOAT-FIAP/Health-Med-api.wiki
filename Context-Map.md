@@ -16,6 +16,17 @@ _Estilo arquitetural: Microsserviços._
 > _Informações Adicionais:_\
 > _Devido ao fato de todos os Bounded Context estarem sob responsabilidade da mesma equipe, o collaboration pattern escolhido foi o Partnership tendo em vista que a equipe controla todos os contextos delimitados envolvidos._
 
+# Classificação de subdomínios
+
+| Subdomínio | Classificação |
+|--------|--------|
+| Autoatendimento | Core |
+| Acompanhamento de Pedidos | Core |
+| Gateway de Pagamento | Genérico |
+| Gerenciamento de Cardápio | Suporte |
+| Gerenciamento de Clientes | Suporte |
+| Painel Administrativo | Suporte |
+
 # Legenda
 
 > U - Upstream\

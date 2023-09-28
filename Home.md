@@ -1,10 +1,10 @@
-Welcome to the RMS-backend-fase01 wiki!
+Seja bem-vindo ao quartel-general do grupo 💀BOPE💀, soldado!🫡
 
-Seja bem vindo Soldado!
+![bope-faca-na-carveira-knife-skull-logo-250x250px](https://github.com/Grupo-G03-4SOAT-FIAP/RMS-backend-fase01/assets/5115895/015e9b41-d252-488c-a042-89b1dc856218)
 
-Grupo: G03
-Turma: 4SOAT
-Curso: Pós Tech em Software Architecture
+Grupo: G03\
+Turma: 4SOAT\
+Curso: Pós Tech em Software Architecture\
 https://postech.fiap.com.br/curso/software-architecture/
 
 # Membros do grupo

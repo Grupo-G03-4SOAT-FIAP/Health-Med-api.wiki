@@ -37,7 +37,7 @@ Soldada 05\
 RM352067\
 https://github.com/anaplopes
 
-## Como contribuir
+# Como contribuir
 
 Confira no link abaixo algumas dicas e boas práticas ao contribuir no projeto.\
 https://github.com/Grupo-G03-4SOAT-FIAP/RMS-backend-fase01/blob/main/CONTRIBUTING.md

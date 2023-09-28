@@ -8,6 +8,8 @@ _Turma: 4SOAT_\
 _Curso: Pós Tech em Software Architecture_\
 _https://postech.fiap.com.br/curso/software-architecture/_
 
+> _O nome do grupo é uma homenagem em referência ao filme "Tropa de Elite" do cineasta José Padilha._
+
 # Membros do grupo
 
 Soldado 01\

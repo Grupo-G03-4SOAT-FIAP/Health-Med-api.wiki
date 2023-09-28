@@ -2,10 +2,10 @@ Seja bem-vindo ao quartel-general do grupo **BOPE**, soldado!🫡
 
 ![bope-faca-na-carveira-knife-skull-logo-250x250px](https://github.com/Grupo-G03-4SOAT-FIAP/RMS-backend-fase01/assets/5115895/015e9b41-d252-488c-a042-89b1dc856218)
 
-Grupo: G03\
-Turma: 4SOAT\
-Curso: Pós Tech em Software Architecture\
-https://postech.fiap.com.br/curso/software-architecture/
+_Grupo: G03_\
+_Turma: 4SOAT_\
+_Curso: Pós Tech em Software Architecture_\
+_https://postech.fiap.com.br/curso/software-architecture/_
 
 # Membros do grupo
 

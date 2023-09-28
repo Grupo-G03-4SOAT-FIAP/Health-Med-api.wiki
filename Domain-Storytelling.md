@@ -17,12 +17,3 @@ Para visualizar as Domain Stories utilizando a ferramenta [egon.io](https://egon
 ### Domínio Digitalizado *(TO-BE)*
 
 [Clique aqui para baixar o arquivo .dst](/docs/ddd/domain-storytelling/domain-story-digitalizado.dst)
-
-## Event Storming
-
-Clique no link abaixo para acessar o board no Miro.\
-https://miro.com/app/board/uXjVMkhS5vo=/?share_link_id=406772706555
-
-## Glossário da Linguagem Ubíqua
-
-O Glossário da Linguagem Ubíqua do DDD está disponível em https://github.com/Grupo-G03-4SOAT-FIAP/RMS-backend-fase01/wiki/Gloss%C3%A1rio-da-Linguagem-Ub%C3%ADqua-do-DDD

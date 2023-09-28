@@ -1,9 +1,3 @@
-Confira abaixo a documentação do projeto.
-
-# Domain-Driven Design
-
-## Domain Storytelling
-
 As Domain Stories encontram-se na pasta [/docs/ddd/domain-storytelling](/docs/ddd/domain-storytelling).\
 Para visualizar as Domain Stories utilizando a ferramenta [egon.io](https://egon.io/) siga o passo a passo abaixo:
 1. Navegue até o site https://egon.io/app-v1/

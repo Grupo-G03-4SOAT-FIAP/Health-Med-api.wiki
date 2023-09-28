@@ -8,3 +8,5 @@ Para gerar e visualizar o Context Map utilizando a ferramenta [Context Mapper](h
 4. Baixe e instale a última versão do Graphviz de https://graphviz.org/download/
 5. Abra o arquivo `context-map.cml` no Visual Studio Code;
 6. Clique com o botão direito do mouse sobre o código do Context Map > **Generate Graphical Context Map**.
+
+# Fase 01

@@ -37,5 +37,5 @@ https://github.com/anaplopes
 
 ## Como contribuir
 
-Confira no link abaixo algumas dicas de convenções e boas práticas a serem consideradas ao contribuir com o projeto.\
+Confira no link abaixo algumas dicas e boas práticas ao contribuir no projeto.\
 https://github.com/Grupo-G03-4SOAT-FIAP/RMS-backend-fase01/blob/main/CONTRIBUTING.md

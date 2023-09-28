@@ -1,4 +1,5 @@
-Seja bem-vindo ao quartel-general do grupo **BOPE**, soldado!🫡
+Seja bem-vindo ao quartel-general do grupo **BOPE**, soldado!🫡\
+Utilize o menu a direita para navegar no conteúdo da Wiki.
 
 ![bope-faca-na-carveira-knife-skull-logo-250x250px](https://github.com/Grupo-G03-4SOAT-FIAP/RMS-backend-fase01/assets/5115895/015e9b41-d252-488c-a042-89b1dc856218)
 

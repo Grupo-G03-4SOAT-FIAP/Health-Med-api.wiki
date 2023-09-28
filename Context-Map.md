@@ -1,4 +1,4 @@
-O código-fonte do Context Map encontra-se na pasta [/docs/ddd/context-map](/docs/ddd/context-map)
+O código-fonte do Context Map encontra-se na pasta [/docs/ddd/context-map](https://github.com/Grupo-G03-4SOAT-FIAP/RMS-backend-fase01/tree/main/docs/ddd/context-map)
 
 # Fase 01
 _Estilo arquitetural: Monolito._

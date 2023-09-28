@@ -6,8 +6,8 @@ Para visualizar as Domain Stories utilizando a ferramenta [egon.io](https://egon
 
 # Domínio Puro *(AS-IS)*
 
-[Clique aqui para baixar o arquivo .dst](/docs/ddd/domain-storytelling/domain-story-puro.dst)
+[Clique aqui para baixar o arquivo .dst](https://github.com/Grupo-G03-4SOAT-FIAP/RMS-backend-fase01/blob/main/docs/ddd/domain-storytelling/domain-story-puro.dst)
 
 # Domínio Digitalizado *(TO-BE)*
 
-[Clique aqui para baixar o arquivo .dst](/docs/ddd/domain-storytelling/domain-story-digitalizado.dst)
+[Clique aqui para baixar o arquivo .dst](https://github.com/Grupo-G03-4SOAT-FIAP/RMS-backend-fase01/blob/main/docs/ddd/domain-storytelling/domain-story-digitalizado.dst)

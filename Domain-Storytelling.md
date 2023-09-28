@@ -1,14 +1,18 @@
 # Domínio Puro *(AS-IS)*
 
-[Clique aqui para baixar o arquivo .dst](https://github.com/Grupo-G03-4SOAT-FIAP/RMS-backend-fase01/blob/main/docs/ddd/domain-storytelling/domain-story-puro.dst)
+Clique na imagem para expandir.
 
-![Domínio Puro](https://github.com/Grupo-G03-4SOAT-FIAP/RMS-backend-fase01/assets/5115895/98cd14a9-ee22-4633-9409-634d74ff5f89)
+[ ![](https://github.com/Grupo-G03-4SOAT-FIAP/RMS-backend-fase01/assets/5115895/98cd14a9-ee22-4633-9409-634d74ff5f89) ](https://github.com/Grupo-G03-4SOAT-FIAP/RMS-backend-fase01/assets/5115895/98cd14a9-ee22-4633-9409-634d74ff5f89)
+
+[Clique aqui para baixar o arquivo .dst](https://github.com/Grupo-G03-4SOAT-FIAP/RMS-backend-fase01/blob/main/docs/ddd/domain-storytelling/domain-story-puro.dst)
 
 # Domínio Digitalizado *(TO-BE)*
 
-[Clique aqui para baixar o arquivo .dst](https://github.com/Grupo-G03-4SOAT-FIAP/RMS-backend-fase01/blob/main/docs/ddd/domain-storytelling/domain-story-digitalizado.dst)
+Clique na imagem para expandir.
 
-![Domínio Digitalizado](https://github.com/Grupo-G03-4SOAT-FIAP/RMS-backend-fase01/assets/5115895/9d2fb3bc-d191-464c-88a7-6934705a6e7f)
+[ ![](https://github.com/Grupo-G03-4SOAT-FIAP/RMS-backend-fase01/assets/5115895/9d2fb3bc-d191-464c-88a7-6934705a6e7f) ](https://github.com/Grupo-G03-4SOAT-FIAP/RMS-backend-fase01/assets/5115895/9d2fb3bc-d191-464c-88a7-6934705a6e7f)
+
+[Clique aqui para baixar o arquivo .dst](https://github.com/Grupo-G03-4SOAT-FIAP/RMS-backend-fase01/blob/main/docs/ddd/domain-storytelling/domain-story-digitalizado.dst)
 
 ## Como editar
 

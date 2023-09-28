@@ -14,8 +14,7 @@
 
 > [Clique aqui para baixar o arquivo .dst](https://github.com/Grupo-G03-4SOAT-FIAP/RMS-backend-fase01/blob/main/docs/ddd/domain-storytelling/domain-story-digitalizado.dst)
 
-## Como editar as Domain Stories
-
+# Como editar
 As Domain Stories encontram-se na pasta [/docs/ddd/domain-storytelling](/docs/ddd/domain-storytelling)
 
 Para editar as Domain Stories utilizando a ferramenta [egon.io](https://egon.io/) siga o passo a passo abaixo:

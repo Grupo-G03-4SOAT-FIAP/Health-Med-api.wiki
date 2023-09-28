@@ -1,3 +1,5 @@
+O código-fonte do Context Map encontra-se na pasta [/docs/ddd/context-map](/docs/ddd/context-map)
+
 # Fase 01
 _Estilo arquitetural: Monolito._
 
@@ -25,8 +27,6 @@ _Estilo arquitetural: Microsserviços._
 > _RMS - Restaurant Management System é o nome que o setor de Bares e Restaurantes da para o tipo de sistema que prove autoatendimento, controla pedidos, processa pagamentos, e etc. Fonte: The Sustainable Chef: The Environment in Culinary Arts, Restaurants, and Hospitality - Chapter 12._
 
 # Como gerar o Context Map
-
-O código-fonte do Context Map encontra-se na pasta [/docs/ddd/context-map](/docs/ddd/context-map)
 
 Para gerar e visualizar o Context Map utilizando a ferramenta [Context Mapper](https://contextmapper.org/) siga o passo a passo abaixo:
 

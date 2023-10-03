@@ -41,3 +41,7 @@ https://github.com/anaplopes
 
 Confira no link abaixo algumas dicas e boas práticas ao contribuir no projeto.\
 https://github.com/Grupo-G03-4SOAT-FIAP/RMS-backend-fase01/blob/main/CONTRIBUTING.md
+
+# Trello
+
+https://trello.com/b/VhRLYKUc/tech-challenge-fase-1

@@ -12,11 +12,6 @@ _https://postech.fiap.com.br/curso/software-architecture/_
 
 # Membros do grupo
 
-Soldado 01\
-**Jonas Eduardo Araldi**\
-RM351068\
-https://github.com/jonasaraldi
-
 Soldado 02\
 **Danilo das Neves Dantas**\
 RM351873\

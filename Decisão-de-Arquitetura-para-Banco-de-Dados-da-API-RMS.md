@@ -28,6 +28,10 @@ Além disso, a decisão de arquitetura para o banco de dados deve levar em conta
 
 Entendemos que no Tech Challenge os dados da aplicação são essencialmente relacionais: Clientes se relacionam com Pedidos, que por sua vez se relacionam com os Produtos e com Categorias. Após análise das principais opções disponíveis, entendemos que o modelo relacional é o que mais se adequa para o nosso problema de negócio.
 
+### DER - Diagrama Entidade-Relacionamento
+
+![image](https://github.com/Grupo-G03-4SOAT-FIAP/rms-bff/assets/5115895/1ea1c4db-7c19-42c3-aaee-26cd4dde663d)
+
 Optamos por utilizar o banco de dados PostgreSQL, por ele proporcionar uma modelagem de dados relacional eficiente, permitindo uma representação clara de entidades como clientes, pedidos e itens do menu como categorias e produtos. Sua robustez no suporte a transações ACID é crucial para garantir a consistência e confiabilidade das operações críticas envolvidas no registro de pedidos e processamento de pagamentos. O PostgreSQL oferece desempenho sólido e recursos avançados de otimização, atendendo a exigência de tempo de resposta rápida necessária em ambiente dinâmico e movimentado. A capacidade nativa do PostgreSQL para lidar com dados semiestruturados, como o formato _JSON_, é vital para armazenar detalhes específicos dos pedidos de forma eficiente. A natureza escalável do PostgreSQL permite gerenciar eficazmente um grande volume de transações simultâneas.
 
 💡A escolha do PostgreSQL, por ser uma solução de código aberto, alinha-se com considerações orçamentárias, proporcionando uma opção econômica adequada.

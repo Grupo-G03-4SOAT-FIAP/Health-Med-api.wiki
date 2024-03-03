@@ -67,7 +67,7 @@ Porém, entendemos que para o futuro o Amazon Redshift pode ser uma solução in
 <summary>Por que não optamos pelo modelo Chave-Valor?</summary>
 
 Por hora optamos por não utilizar ainda um banco de dados Chave-Valor. O modelo Chave-Valor é limitado e não atende bem as necessidades de junção e agregação para ser adotado como banco de dados principal para o Tech Challenge. Porém, entendemos que o modelo chave-valor poderia ser utilizado no futuro, como cache em memória para melhorar a latência e tempo de resposta da nossa aplicação.\
-Nossa aplicação é relativamente pequena e ainda possui poucos usuários, porém, o AWS ElastiCache com Redis será a nossa primeira opção no futuro quando a aplicação alcançar uma quantidade significativa de usuários simultâneos. Ao combinar o Amazon RDS (PostgresSQL) com o AWS ElastiCache (Redis) podemos aliviar a carga sob a instância do PostgresSQL e melhorar a performance e latência da aplicação. Nessa ocasião, optaremos por utilizar a política de despejo de chaves (Eviction Policy) LRU - Least Recently Used “allkeys-lru” no Redis.
+Nossa aplicação é relativamente pequena e ainda possui poucos usuários, porém, o AWS ElastiCache com Redis será a nossa primeira opção no futuro quando a aplicação alcançar uma quantidade significativa de usuários simultâneos. Ao combinar o Amazon RDS (PostgresSQL) com o AWS ElastiCache (Redis) podemos aliviar a carga sob a instância do PostgresSQL e melhorar a performance e latência da aplicação. Nessa ocasião, optaremos por utilizar a política de despejo de chaves (Eviction Policy) LRU - Least Recently Used `allkeys-lru` no Redis.
 
 </details>
 

@@ -1,1 +1,10 @@
+# Architectural Decision Records (ADRs)
+
 An [Architectural Decision (AD)](https://en.wikipedia.org/wiki/Architectural_decision) is a justified design choice that addresses a functional or non-functional requirement that is architecturally significant. An [Architecturally Significant Requirement (ASR)](https://en.wikipedia.org/wiki/Architecturally_significant_requirements) is a requirement that has a measurable effect on the architecture and quality of a software and/or hardware system. An Architectural Decision Record (ADR) captures a single AD and its rationale; the collection of ADRs created and maintained in a project constitute its decision log. All these are within the topic of Architectural Knowledge Management (AKM), but ADR usage can be extended to design and other decisions (“any decision record”).
+
+> Fonte: https://adr.github.io/
+
+## Architectural Decisions
+
+[Decisão de Arquitetura para Banco de Dados da API RMS](https://github.com/Grupo-G03-4SOAT-FIAP/rms-bff/wiki/Decis%C3%A3o-de-Arquitetura-para-Banco-de-Dados-da-API-RMS)\
+_Data: 2024-02-27_

@@ -89,7 +89,7 @@ Nossa aplicação não armazena dados temporais, como histórico de preços por 
 
 <details>
 
-<summary>Por que não optamos pelo modelo de Engine de buscas?</summary>
+<summary>Por que não optamos pelo modelo de Engine de Buscas?</summary>
 
 Nossa aplicação não realiza buscas textuais por produtos ou categorias, esse não é um requisito para o Tech Challenge. Sendo assim, não vemos aplicabilidade do modelo de engine de buscas e índice invertido, como o Elasticsearch ou Apache Solar por exemplo. Porém, entendemos que poderíamos eventualmente no futuro utilizar o ElasticSearch através da stack EFK para armazenamento e análise e agregação de logs, apesar deste não ser um requisito para o Tech Challenge.
 

@@ -22,7 +22,6 @@ Além disso, a decisão de arquitetura para o banco de dados deve levar em conta
 > Descrição das decisões tomadas frente às forças e considerações, em voz ativa, sentenças completas e organizadas em parágrafos.
 --->
 
-> [!IMPORTANT]
 > Modelo utilizado: Relacional\
 > SGBD utilizado: PostgreSQL v16.1\
 > Infraestrutura: Amazon RDS

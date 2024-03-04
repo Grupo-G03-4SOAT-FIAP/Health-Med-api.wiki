@@ -1,15 +1,14 @@
-# Decisão de Arquitetura para Banco de Dados da API RMS
+# Título: Decisão de Arquitetura para Banco de Dados da API RMS
 
-_Data: 2024-02-27_
-
-## Status
-
-`Proposta`
+_Data: 2024-02-27_\
+_Status: `Proposta`_
 
 ## Contexto
 
+<!---
 > (por quê)\
 > Traz as considerações e forças que levaram a tomar a decisão, incluindo tecnológicas, políticas, econômicas, sociais e relativas ao projeto.
+--->
 
 A API é responsável por manter registros precisos de pedidos dos clientes, processar transações de pagamento em tempo real e fornecer atualizações de status instantâneas.
 O contexto inclui a necessidade de equilibrar a robustez do sistema, a eficiência operacional e a capacidade de escalabilidade para atender às demandas de um ambiente dinâmico e movimentado, caracterizado por um grande volume de transações simultâneas.
@@ -18,8 +17,10 @@ Além disso, a decisão de arquitetura para o banco de dados deve levar em conta
 
 ## Decisão
 
+<!---
 > (O que/Como)\
 > Descrição das decisões tomadas frente às forças e considerações, em voz ativa, sentenças completas e organizadas em parágrafos.
+--->
 
 > [!IMPORTANT]
 > Modelo utilizado: Relacional\
@@ -28,22 +29,20 @@ Além disso, a decisão de arquitetura para o banco de dados deve levar em conta
 
 Entendemos que no Tech Challenge os dados da aplicação são essencialmente relacionais: Clientes se relacionam com Pedidos, que por sua vez se relacionam com os Produtos e com Categorias. Após análise das principais opções disponíveis, entendemos que o modelo relacional é o que mais se adequa para o nosso problema de negócio.
 
-### DER - Diagrama Entidade-Relacionamento
-
-![image](https://github.com/Grupo-G03-4SOAT-FIAP/rms-bff/assets/5115895/1ea1c4db-7c19-42c3-aaee-26cd4dde663d)
+![DER](https://github.com/Grupo-G03-4SOAT-FIAP/rms-bff/assets/5115895/1ea1c4db-7c19-42c3-aaee-26cd4dde663d)
+*DER - Diagrama Entidade-Relacionamento*
 
 Optamos por utilizar o banco de dados PostgreSQL, por ele proporcionar uma modelagem de dados relacional eficiente, permitindo uma representação clara de entidades como clientes, pedidos e itens do menu como categorias e produtos. Sua robustez no suporte a transações ACID é crucial para garantir a consistência e confiabilidade das operações críticas envolvidas no registro de pedidos e processamento de pagamentos. O PostgreSQL oferece desempenho sólido e recursos avançados de otimização, atendendo a exigência de tempo de resposta rápida necessária em ambiente dinâmico e movimentado. A capacidade nativa do PostgreSQL para lidar com dados semiestruturados, como o formato _JSON_, é vital para armazenar detalhes específicos dos pedidos de forma eficiente. A natureza escalável do PostgreSQL permite gerenciar eficazmente um grande volume de transações simultâneas.
 
 💡A escolha do PostgreSQL, por ser uma solução de código aberto, alinha-se com considerações orçamentárias, proporcionando uma opção econômica adequada.
 
-> [!NOTE]
-> Além disso, outros motivos que embasaram a nossa escolha foram:
-> - O poder e flexibilidade da linguagem de consulta SQL facilita a geração de relatórios e a junção, agregação, filtragem e ordenação dos dados;
-> - O modelo relacional e a linguagem SQL são populares, mesmo entre os profissionais de nível mais iniciante que possam vir a fazer parte da equipe;
-> - A normalização, o schema, a integridade referencial e a consistência ajudam a impor disciplina, contribuindo para uma melhor qualidade de dados;
-> - Suporte a transações ACID, garantindo atomicidade, consistência, isolamento e durabilidade dos dados;
-> - Pode ser utilizado também opcionalmente em conjunto com um banco de dados do tipo Key-Value/Chave-Valor como cache, como o Redis ou memcached ou AWS ElastiCache por exemplo.
-> - Também podem trabalhar em clusters (com algumas limitações importantes quando comparado ao NoSQL) através da criação de Réplicas muti-AZ somente leitura no modelo master/slave, com replicação assíncrona, oferecendo tolerância a falhas.
+Além disso, outros motivos que embasaram a nossa escolha foram:
+- O poder e flexibilidade da linguagem de consulta SQL facilita a geração de relatórios e a junção, agregação, filtragem e ordenação dos dados;
+- O modelo relacional e a linguagem SQL são populares, mesmo entre os profissionais de nível mais iniciante que possam vir a fazer parte da equipe;
+- A normalização, o schema, a integridade referencial e a consistência ajudam a impor disciplina, contribuindo para uma melhor qualidade de dados;
+- Suporte a transações ACID, garantindo atomicidade, consistência, isolamento e durabilidade dos dados;
+- Pode ser utilizado também opcionalmente em conjunto com um banco de dados do tipo Key-Value/Chave-Valor como cache, como o Redis ou memcached ou AWS ElastiCache por exemplo.
+- Também podem trabalhar em clusters (com algumas limitações importantes quando comparado ao NoSQL) através da criação de Réplicas muti-AZ somente leitura no modelo master/slave, com replicação assíncrona, oferecendo tolerância a falhas.
 
 <details>
 
@@ -97,6 +96,8 @@ Nossa aplicação não realiza buscas textuais por produtos ou categorias, esse 
 
 ## Consequências
 
+<!---
 > Descrição das consequências após a tomada da decisão, incluindo as positivas e as negativas, quando houver. Tudo que puder afetar o time e o projeto deve ser registrado.
+--->
 
 Ao escolher o PostgreSQL como banco de dados para a API, esperamos contribuir significativamente para a eficiência operacional, garantindo tempos de resposta rápidos, manuseio de dados complexos e escalabilidade confiável, promovendo uma experiência positiva para os usuários finais.

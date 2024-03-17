@@ -22,8 +22,8 @@ Além disso, a decisão de arquitetura para o banco de dados deve levar em conta
 > Descrição das decisões tomadas frente às forças e considerações, em voz ativa, sentenças completas e organizadas em parágrafos.
 --->
 
-> Modelo de dados: Relacional\
-> SGBD utilizado: PostgreSQL v16.1\
+> Modelo: Relacional\
+> SGBD: PostgreSQL v16.1\
 > Infraestrutura: Amazon RDS
 
 Entendemos que no Tech Challenge os dados da aplicação são essencialmente relacionais: Clientes se relacionam com Pedidos, que por sua vez se relacionam com os Produtos e com Categorias. Após análise das principais opções disponíveis, entendemos que o modelo relacional é o que mais se adequa para o nosso problema de negócio.

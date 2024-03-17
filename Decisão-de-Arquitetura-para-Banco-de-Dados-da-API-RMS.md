@@ -32,7 +32,7 @@ Entendemos que no Tech Challenge os dados da aplicação são essencialmente rel
 
 *DER - Diagrama Entidade-Relacionamento*
 
-Optamos por utilizar o banco de dados PostgreSQL, por ele proporcionar uma modelagem de dados relacional eficiente, permitindo uma representação clara de entidades como clientes, pedidos e itens do menu como categorias e produtos. Sua robustez no suporte a transações ACID é crucial para garantir a consistência e confiabilidade das operações críticas envolvidas no registro de pedidos e processamento de pagamentos. O PostgreSQL oferece desempenho sólido e recursos avançados de otimização, atendendo a exigência de tempo de resposta rápida necessária em ambiente dinâmico e movimentado. O PostgreSQL permite gerenciar eficazmente um grande volume de transações simultâneas.
+Optamos por utilizar o SGBD PostgreSQL, por ele proporcionar uma modelagem de dados relacional eficiente, permitindo a representação de entidades como clientes, pedidos e itens do menu como categorias e produtos. Sua robustez e suporte a transações ACID é crucial para garantir a consistência e confiabilidade das operações críticas envolvidas no registro de pedidos e também no registro do processamento de pagamentos. O PostgreSQL oferece também desempenho sólido e recursos avançados de otimização, atendendo a exigência de tempo de resposta rápida necessária em ambiente dinâmico e movimentado. O PostgreSQL permite gerenciar eficazmente um grande volume de transações simultâneas.
 
 💡A escolha do PostgreSQL, por ser uma solução de código aberto, alinha-se com considerações orçamentárias, proporcionando uma opção econômica adequada.
 

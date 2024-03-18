@@ -10,7 +10,7 @@ _Status: `Proposta`_
 > Traz as considerações e forças que levaram a tomar a decisão, incluindo tecnológicas, políticas, econômicas, sociais e relativas ao projeto.
 --->
 
-A API é responsável por registrar pedidos dos clientes, processar transações de pagamento em tempo real e fornecer atualizações de status instantâneas.
+A API é responsável por registrar pedidos dos clientes, processar transações de pagamento e disponibilizar atualizações de status dos pedidos.
 O contexto inclui a necessidade de equilibrar a robustez do sistema, a eficiência operacional e a capacidade de escalabilidade para atender às demandas em um ambiente dinâmico e movimentado, caracterizado por um grande volume de transações simultâneas.
 Diante desses desafios e requisitos específicos, a escolha do banco de dados tornou-se crucial no processo de arquitetura da aplicação.
 Além disso, a decisão de arquitetura para o banco de dados deve levar em conta aspectos como a modelagem de dados relacional, suporte transacional, desempenho e a capacidade de lidar com estruturas de dados complexas, bem como considerações práticas, como custo e suporte da comunidade.

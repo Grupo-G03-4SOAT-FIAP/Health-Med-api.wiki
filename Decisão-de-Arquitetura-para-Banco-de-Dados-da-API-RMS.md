@@ -42,7 +42,7 @@ Além disso, outros motivos que embasaram a nossa escolha foram:
 - A normalização, o schema, a integridade referencial e a consistência ajudam a impor disciplina, contribuindo para uma melhor qualidade de dados;
 - Suporte a transações ACID, garantindo atomicidade, consistência, isolamento e durabilidade dos dados;
 - Pode ser utilizado também opcionalmente em conjunto com um banco de dados do tipo Key-Value/Chave-Valor como cache, como o Redis ou memcached ou AWS ElastiCache por exemplo.
-- Também podem trabalhar em clusters (com algumas limitações importantes quando comparado ao NoSQL) através da criação de Réplicas muti-AZ somente leitura no modelo master/slave, com replicação assíncrona, oferecendo tolerância a falhas.
+- Também podem trabalhar em clusters (com algumas limitações importantes quando comparado ao NoSQL) através da criação de Réplicas muti-AZ somente leitura no modelo master/slave, com replicação assíncrona, oferecendo tolerância a falhas. Apesar de acreditarmos que, por hora, ainda não há essa necessidade.
 
 <details>
 

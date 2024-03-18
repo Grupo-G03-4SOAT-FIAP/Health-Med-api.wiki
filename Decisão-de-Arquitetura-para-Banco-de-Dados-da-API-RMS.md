@@ -26,7 +26,7 @@ Além disso, a decisão de arquitetura para o banco de dados deve levar em conta
 > SGBD: PostgreSQL v16.1\
 > Infraestrutura: Amazon RDS
 
-Entendemos que no Tech Challenge os dados da aplicação são essencialmente relacionais: Clientes se relacionam com Pedidos, que por sua vez se relacionam com Produtos e com Categorias. Após análise das principais opções disponíveis, entendemos que o modelo relacional é o que mais se adequa para o nosso problema de negócio.
+Entendemos que no Tech Challenge os dados da aplicação são essencialmente relacionais: Clientes se relacionam com Pedidos, que por sua vez se relacionam com Produtos e com Categorias. Após análise das principais opções disponíveis, entendemos que o modelo relacional é o que mais se adequa para o nosso problema de negócio e contexto atual.
 
 ![DER](https://github.com/Grupo-G03-4SOAT-FIAP/rms-bff/blob/main/docs/der/der-rms.pgerd.png)
 

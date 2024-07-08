@@ -44,4 +44,4 @@ https://github.com/Grupo-G03-4SOAT-FIAP/RMS-backend-fase01/blob/main/CONTRIBUTIN
 
 # Trello
 
-https://trello.com/b/VhRLYKUc/tech-challenge-fase
+https://trello.com/b/VhRLYKUc/tech-challenge

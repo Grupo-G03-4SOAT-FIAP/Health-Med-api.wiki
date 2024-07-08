@@ -32,6 +32,11 @@ Soldada 05\
 RM352067\
 https://github.com/anaplopes
 
+Soldado 04\
+**Diego Luis de Oliveira**\
+RM352001\
+https://github.com/DiegoOLiveira-dev
+
 # Como contribuir
 
 Confira no link abaixo algumas dicas e boas práticas ao contribuir no projeto.\

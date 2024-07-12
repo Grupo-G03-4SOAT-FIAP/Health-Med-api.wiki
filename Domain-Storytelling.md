@@ -16,7 +16,7 @@
 
 # Como editar as domain stories
 
-As Domain Stories encontram-se na pasta [/docs/ddd/domain-storytelling](/docs/ddd/domain-storytelling)
+As Domain Stories encontram-se na pasta [/docs/ddd/domain-storytelling](https://github.com/Grupo-G03-4SOAT-FIAP/rms-api-pedidos/tree/main/docs/ddd/domain-storytelling)
 
 Para editar as Domain Stories utilizando a ferramenta [egon.io](https://egon.io/) siga o passo a passo abaixo:
 1. Navegue até o site https://egon.io/app-v1/

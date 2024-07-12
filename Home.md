@@ -32,7 +32,7 @@ Soldada 05\
 RM352067\
 https://github.com/anaplopes
 
-Soldado 04\
+Soldado 06\
 **Diego Luis de Oliveira**\
 RM352001\
 https://github.com/DiegoOLiveira-dev

@@ -40,7 +40,7 @@ https://github.com/DiegoOLiveira-dev
 # Como contribuir
 
 Confira no link abaixo algumas dicas e boas práticas ao contribuir no projeto.\
-https://github.com/Grupo-G03-4SOAT-FIAP/RMS-backend-fase01/blob/main/CONTRIBUTING.md
+https://github.com/Grupo-G03-4SOAT-FIAP/rms-api-pedidos/blob/main/CONTRIBUTING.md
 
 # Trello
 

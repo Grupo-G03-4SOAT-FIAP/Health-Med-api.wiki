@@ -5,7 +5,7 @@
 
 ## Architectural Decisions
 
-- [Decisão de Arquitetura para Banco de Dados da API RMS](https://github.com/Grupo-G03-4SOAT-FIAP/rms-api-pedidos/wiki/Decis%C3%A3o-de-Arquitetura-para-Banco-de-Dados-da-API-RMS)\
+- [Decisão de Arquitetura para Banco de Dados da Health&Med](https://github.com/Grupo-G03-4SOAT-FIAP/Health-Med-api/wiki/Decis%C3%A3o-de-Arquitetura-para-Banco-de-Dados-da-Health&Med)\
 _Data: 2024-02-27_
 
 

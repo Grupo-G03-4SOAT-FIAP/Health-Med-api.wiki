@@ -1,6 +1,6 @@
-# Título: Decisão de Arquitetura para Banco de Dados da API RMS
+# Título: Decisão de Arquitetura para Banco de Dados da Health&Med
 
-_Data: 2024-02-27_\
+_Data: 2024-07-21_\
 _Status: `Proposta`_
 
 ## Contexto

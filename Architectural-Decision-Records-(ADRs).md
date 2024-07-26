@@ -5,16 +5,16 @@
 
 ## Architectural Decisions
 
-- [Decisão de Arquitetura MVP Health&Med](https://github.com/Grupo-G03-4SOAT-FIAP/Health-Med-api/wiki/Decis%C3%A3o-de-Arquitetura-para-o-MVP-da-Health&Med)\
-_Data: 2024-07-25_
+- [Decisão de Arquitetura MVP Health&Med](https://github.com/Grupo-G03-4SOAT-FIAP/Health-Med-api/wiki/Decis%C3%A3o-de-Arquitetura-MVP-Health&Med)\
+_Data: 2024-07-26_
 
 - [Decisão de Arquitetura SAGA Health&Med](https://github.com/Grupo-G03-4SOAT-FIAP/Health-Med-api/wiki/Decis%C3%A3o-de-Arquitetura-para-SAGA-da-Health&Med)\
-_Data: 2024-07-25_
+_Data: 2024-07-26_
 
 - [Decisão de Banco de Dados Health&Med](https://github.com/Grupo-G03-4SOAT-FIAP/Health-Med-api/wiki/Decis%C3%A3o-de-Arquitetura-para-Banco-de-Dados-da-Health&Med)\
-_Data: 2024-07-25_
+_Data: 2024-07-26_
 
 - [Decisão de BFF Health&Med](https://github.com/Grupo-G03-4SOAT-FIAP/Health-Med-api/wiki/Decis%C3%A3o-de-Arquitetura-para-o-BFF-da-Health&Med)\
-_Data: 2024-07-25_
+_Data: 2024-07-26_
 
 

@@ -1,5 +1,3 @@
-# Título: Decisão de Arquitetura MVP Health&Med
-
 _Data: 2024-07-26_\
 _Status: `Aceita`_
 

@@ -13,19 +13,19 @@ Além de conter as funcionalidades de agendamento e realização de consultas on
 
 Escolher a arquitetura para o novo sistema proprietário da Health&Med.
 
-Opções Consideradas
+**Opções Consideradas**
 1.	Monolito Modular
 2.	Microserviços
 
 > "Você não deve iniciar um novo projeto com microsserviços, mesmo se tiver certeza de que seu aplicativo será grande o suficiente para valer a pena." — [Martin Fowler](https://martinfowler.com/bliki/MonolithFirst.html#:~:text=you%20shouldn%27t%20start%20a%20new%20project%20with%20microservices%2C%20even%20if%20you%27re%20sure%20your%20application%20will%20be%20big%20enough%20to%20make%20it%20worthwhile.)
 
-Monolito Modular foi escolhido por uma combinação de fatores que se alinham com as necessidades e objetivos do projeto:
+**Monolito Modular** foi escolhido por uma combinação de fatores que se alinham com as necessidades e objetivos do projeto:
 
-1.	Complexidade de Implementação: A arquitetura de microserviços pode ser excessivamente complexa para uma startup em fase inicial. Implementar e gerenciar dezenas ou centenas de serviços independentes requer uma infraestrutura sofisticada e uma equipe com experiência em DevOps, que pode ser um recurso limitado na Health&Med.
-2.	Facilidade de Desenvolvimento: Com um monolito modular, os desenvolvedores podem trabalhar em uma única base de código, o que simplifica o processo de desenvolvimento, teste e depuração. Isso é benéfico para equipes menores e permite um desenvolvimento mais rápido e eficiente.
-3.	Desempenho e Latência: Um monolito evita a sobrecarga de comunicação entre serviços, que pode introduzir latência significativa. Para um sistema crítico como o de agendamento e realização de consultas, a performance é crucial para garantir uma boa experiência ao usuário.
-4.	Custo: Gerenciar uma arquitetura de microserviços geralmente envolve custos operacionais mais altos, devido à necessidade de ferramentas de orquestração, monitoração, logging e mais. Um monolito modular pode ser mais econômico em termos de infraestrutura e ferramentas necessárias.
-5.	Evolução Gradual: Começar com um monolito modular permite à Health&Med lançar rapidamente um produto funcional e, à medida que o sistema e a base de usuários crescem, a empresa pode identificar melhor os pontos críticos que poderiam ser migrados para microserviços no futuro.
+1.	**Complexidade de Implementação:** A arquitetura de microserviços pode ser excessivamente complexa para uma startup em fase inicial. Implementar e gerenciar dezenas ou centenas de serviços independentes requer uma infraestrutura sofisticada e uma equipe com experiência em DevOps, que pode ser um recurso limitado na Health&Med.
+2.	**Facilidade de Desenvolvimento:** Com um monolito modular, os desenvolvedores podem trabalhar em uma única base de código, o que simplifica o processo de desenvolvimento, teste e depuração. Isso é benéfico para equipes menores e permite um desenvolvimento mais rápido e eficiente.
+3.	**Desempenho e Latência:** Um monolito evita a sobrecarga de comunicação entre serviços, que pode introduzir latência significativa. Para um sistema crítico como o de agendamento e realização de consultas, a performance é crucial para garantir uma boa experiência ao usuário.
+4.	**Custo:** Gerenciar uma arquitetura de microserviços geralmente envolve custos operacionais mais altos, devido à necessidade de ferramentas de orquestração, monitoração, logging e mais. Um monolito modular pode ser mais econômico em termos de infraestrutura e ferramentas necessárias.
+5.	**Evolução Gradual:** Começar com um monolito modular permite à Health&Med lançar rapidamente um produto funcional e, à medida que o sistema e a base de usuários crescem, a empresa pode identificar melhor os pontos críticos que poderiam ser migrados para microserviços no futuro.
 
 
 ## Consequências

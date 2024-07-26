@@ -1,7 +1,7 @@
 # Título: Decisão de SAGA Health&Med
 
 _Data: 2024-07-26_\
-_Status: `Proposta`_
+_Status: `Aceita`_
 
 ## Contexto
 
